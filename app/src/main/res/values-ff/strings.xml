@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Adlam Word Search</string>
+
+    <!-- Home screen -->
+    <string name="home_title">&#x1E910;&#x1E922;&#x1E924;&#x1E922; &#x1E911;&#x1E92E;&#x1E924;&#x1E92E;&#x1E924;</string>
+    <string name="btn_play">&#x1E90A;&#x1E92E;&#x1E934;&#x1E924;&#x1E92E;</string>
+    <string name="btn_scores">&#x1E905;&#x1E92E;&#x1E936;&#x1E935; &#x1E906;&#x1E922;&#x1E93C;&#x1E922;&#x1E924;&#x1E92D; &#x1E90A;&#x1E935;&#x1E93A;&#x1E922;</string>
+    <string name="btn_lexique">&#x1E902;&#x1E92B;&#x1E911;&#x1E905;&#x1E922;&#x1E911;</string>
+    <string name="btn_shop">&#x1E904;&#x1E935;&#x1E93C;&#x1E922;&#x1E911;</string>
+    <string name="label_best_score">&#x1E905;&#x1E92E;&#x1E936;&#x1E935;</string>
+
+    <!-- Selection screen -->
+    <string name="title_selection">&#x1E905;&#x1E92B;&#x1E924;&#x1E92B;&#x1E924;&#x1E92D;</string>
+    <string name="label_difficulty">&#x1E901;&#x1E92E;&#x1E910;&#x1E93C;&#x1E922;&#x1E924;</string>
+    <string name="label_mode">&#x1E903;&#x1E92E;&#x1E923;&#x1E92B;</string>
+    <string name="mode_classic">&#x1E911;&#x1E924;&#x1E922;&#x1E905;&#x1E92D;&#x1E911;</string>
+    <string name="mode_riddle">&#x1E901;&#x1E92B;&#x1E933;&#x1E92D;&#x1E910;&#x1E92B;&#x1E93C;</string>
+    <string name="mode_timed">&#x1E90A;&#x1E922;&#x1E925;&#x1E910;&#x1E935;</string>
+    <string name="diff_easy">&#x1E916;&#x1E92B;&#x1E924;&#x1E924;&#x1E92D;</string>
+    <string name="diff_medium">&#x1E910;&#x1E922;&#x1E924;&#x1E93A;&#x1E922;</string>
+    <string name="diff_hard">&#x1E908;&#x1E922;&#x1E924;&#x1E923;&#x1E92B;</string>
+    <string name="diff_extreme">&#x1E901;&#x1E92B;&#x1E910;&#x1E935;&#x1E934;&#x1E92B;</string>
+    <string name="btn_start">&#x1E90A;&#x1E935;&#x1E924;&#x1E93C;&#x1E935;&#x1E923;&#x1E92B;</string>
+
+    <!-- Game screen -->
+    <string name="btn_hint">&#x1E901;&#x1E922;&#x1E925;&#x1E92B;&#x1E924;&#x1E92B;</string>
+    <string name="label_pause">&#x1E901;&#x1E922;&#x1E908;&#x1E93C;&#x1E92D;&#x1E910;&#x1E922;&#x1E922;</string>
+    <string name="btn_resume">&#x1E914;&#x1E92E;&#x1E911;&#x1E911;&#x1E935;</string>
+
+    <!-- Victory screen -->
+    <string name="msg_victory">&#x1E918;&#x1E922;&#x1E924;&#x1E924;&#x1E935;&#x1E924;&#x1E92E; !</string>
+    <string name="label_name_input">&#x1E90B;&#x1E910;&#x1E923;&#x1E92B; &#x1E903;&#x1E922;&#x1E922;</string>
+    <string name="stat_words">&#x1E903;&#x1E92E;&#x1E93C;&#x1E92D; &#x1E90A;&#x1E935;&#x1E910;&#x1E92D;</string>
+    <string name="btn_play_again">&#x1E90A;&#x1E92E;&#x1E934;&#x1E924;&#x1E92E; &#x1E916;&#x1E92D;&#x1E910;&#x1E910;&#x1E92E; &#x1E916;&#x1E92D;&#x1E910;&#x1E910;&#x1E92D;</string>
+    <string name="btn_new_game">&#x1E916;&#x1E922;&#x1E924;&#x1E924;&#x1E92D; &#x1E916;&#x1E935;&#x1E924;&#x1E93C;&#x1E935; &#x1E916;&#x1E92B;&#x1E934;&#x1E93A;&#x1E92B;</string>
+    <string name="label_share">&#x1E906;&#x1E922;&#x1E93C;&#x1E922;&#x1E924;&#x1E92D;</string>
+    <string name="btn_home">&#x1E900;&#x1E924;&#x1E922;&#x1E924;</string>
+    <string name="btn_back">&#x1E919;&#x1E922;&#x1E933;&#x1E93C;&#x1E92D;</string>
+
+    <!-- Scores screen -->
+    <string name="title_scores">&#x1E906;&#x1E922;&#x1E93C;&#x1E922;&#x1E924;&#x1E92D;</string>
+    <string name="btn_clear_scores">&#x1E913;&#x1E905;&#x1E935;&#x1E910; &#x1E906;&#x1E922;&#x1E93C;&#x1E922;&#x1E924;&#x1E92D;</string>
+    <string name="dialog_clear_title">&#x1E913;&#x1E905;&#x1E935;&#x1E910; &#x1E916;&#x1E935;&#x1E924;&#x1E93C;&#x1E935; &#x1E916;&#x1E92B;&#x1E934;&#x1E93A;&#x1E92B; ？</string>
+    <string name="dialog_clear_msg">&#x1E900;&#x1E934;&#x1E910;&#x1E93A;&#x1E92D; &#x1E916;&#x1E935;&#x1E924;&#x1E93C;&#x1E935; &#x1E916;&#x1E92B;&#x1E934;&#x1E93A;&#x1E92B; &#x1E916;&#x1E922;&#x1E924;&#x1E923;&#x1E92D; &#x1E906;&#x1E922;&#x1E93C;&#x1E922;&#x1E924;&#x1E92D;.</string>
+    <string name="btn_confirm">&#x1E913;&#x1E905;&#x1E935;&#x1E910;</string>
+    <string name="btn_cancel">&#x1E900;&#x1E924;&#x1E922;&#x1E910;</string>
+
+    <!-- Settings screen -->
+    <string name="title_settings">&#x1E905;&#x1E92B;&#x1E934;&#x1E92E;&#x1E924;&#x1E92D;</string>
+    <string name="label_sound">&#x1E905;&#x1E92E;&#x1E910;&#x1E92E;</string>
+    <string name="sub_sound">&#x1E90A;&#x1E92E;&#x1E934;&#x1E924;&#x1E92E; &#x1E910;&#x1E922;&#x1E925;&#x1E92E;</string>
+    <string name="label_haptic">&#x1E910;&#x1E922;&#x1E925;&#x1E92E; &#x1E910;&#x1E922;&#x1E925;&#x1E92E;</string>
+    <string name="sub_haptic">&#x1E90A;&#x1E92E;&#x1E934;&#x1E924;&#x1E92E; &#x1E910;&#x1E922;&#x1E925;&#x1E92E; &#x1E910;&#x1E922;&#x1E925;&#x1E92E;</string>
+    <string name="label_language">&#x1E901;&#x1E92B;&#x1E925;&#x1E910;&#x1E93A;&#x1E922;&#x1E924;</string>
+
+    <!-- Lexique screen -->
+    <string name="search_placeholder">&#x1E906;&#x1E922;&#x1E93C;&#x1E922;&#x1E924;&#x1E92D; &#x1E903;&#x1E92E;&#x1E93C;&#x1E92D;</string>
+
+    <!-- Shop screen -->
+    <string name="label_coins">&#x1E906;&#x1E92D;&#x1E934;&#x1E92B;&#x1E905;</string>
+    <string name="label_no_ads">&#x1E900;&#x1E924;&#x1E922;&#x1E922; &#x1E906;&#x1E935;&#x1E904;&#x1E924;&#x1E92D;&#x1E905;&#x1E92D;&#x1E93C;&#x1E92B;</string>
+
+    <!-- Themes -->
+    <string name="theme_animals">&#x1E901;&#x1E92B;&#x1E93A;&#x1E92B;&#x1E924;&#x1E92D;</string>
+    <string name="theme_family">&#x1E914;&#x1E935;&#x1E908;&#x1E922;&#x1E924;&#x1E92B;</string>
+    <string name="theme_nature">&#x1E933;&#x1E935;&#x1E924;&#x1E922;&#x1E924;&#x1E92D;</string>
+    <string name="theme_body">&#x1E919;&#x1E92D;&#x1E924;&#x1E922;&#x1E924;&#x1E92D; &#x1E919;&#x1E92E;&#x1E924;</string>
+    <string name="theme_food">&#x1E901;&#x1E92E;&#x1E936;&#x1E92D;</string>
+    <string name="theme_colors">&#x1E911;&#x1E935;&#x1E924;&#x1E922;&#x1E924;&#x1E92D;</string>
+    <string name="theme_numbers">&#x1E910;&#x1E935;&#x1E903;&#x1E908;&#x1E935;</string>
+    <string name="theme_objects">&#x1E901;&#x1E923;&#x1E92D;&#x1E910;&#x1E922;&#x1E923;&#x1E92B;</string>
+</resources>

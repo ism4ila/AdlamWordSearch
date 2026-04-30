@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">بحث كلمات أدلام</string>
+    <string name="home_title">بحث كلمات أدلام</string>
+    <string name="btn_play">لعب</string>
+    <string name="btn_scores">أفضل النتائج</string>
+    <string name="btn_lexique">القاموس</string>
+    <string name="btn_shop">المتجر</string>
+    <string name="label_best_score">أفضل نتيجة</string>
+    <string name="title_selection">اختيار اللعبة</string>
+    <string name="label_difficulty">الصعوبة</string>
+    <string name="label_mode">وضع اللعبة</string>
+    <string name="mode_classic">كلاسيكي</string>
+    <string name="mode_riddle">لغز</string>
+    <string name="mode_timed">وقت</string>
+    <string name="diff_easy">سهل</string>
+    <string name="diff_medium">متوسط</string>
+    <string name="diff_hard">صعب</string>
+    <string name="diff_extreme">قوي</string>
+    <string name="btn_start">ابدأ</string>
+    <string name="btn_hint">تلميح</string>
+    <string name="label_pause">إيقاف مؤقت</string>
+    <string name="btn_resume">استئناف</string>
+    <string name="msg_victory">النصر!</string>
+    <string name="label_name_input">اسمك</string>
+    <string name="stat_words">الكلمات الموجودة</string>
+    <string name="btn_play_again">لعب مرة أخرى</string>
+    <string name="btn_new_game">لعبة جديدة</string>
+    <string name="label_share">مشاركة</string>
+    <string name="btn_home">الرئيسية</string>
+    <string name="btn_back">عودة</string>
+    <string name="title_scores">أفضل النتائج</string>
+    <string name="btn_clear_scores">مسح النتائج</string>
+    <string name="dialog_clear_title">مسح النتائج؟</string>
+    <string name="dialog_clear_msg">هل أنت متأكد أنك تريد حذف جميع النتائج؟</string>
+    <string name="btn_confirm">مسح</string>
+    <string name="btn_cancel">إلغاء</string>
+    <string name="title_settings">الإعدادات</string>
+    <string name="label_sound">الصوت</string>
+    <string name="sub_sound">أصوات اللعبة</string>
+    <string name="label_haptic">اللمس</string>
+    <string name="sub_haptic">الاهتزاز عند اللمس</string>
+    <string name="label_language">اللغة</string>
+    <string name="search_placeholder">بحث عن كلمة...</string>
+    <string name="label_coins">عملات</string>
+    <string name="label_no_ads">بدون إعلانات</string>
+
+    <string name="theme_animals">حيوانات</string>
+    <string name="theme_family">عائلة</string>
+    <string name="theme_nature">طبيعة</string>
+    <string name="theme_body">جسم</string>
+    <string name="theme_food">طعام</string>
+    <string name="theme_colors">ألوان</string>
+    <string name="theme_numbers">أرقام</string>
+    <string name="theme_objects">أشياء</string>
+</resources>

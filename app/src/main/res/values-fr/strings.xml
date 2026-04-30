@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Recherche de mots Adlam</string>
+    <string name="home_title">Mots Adlam</string>
+    <string name="btn_play">Jouer</string>
+    <string name="btn_scores">Meilleurs scores</string>
+    <string name="btn_lexique">Lexique</string>
+    <string name="btn_shop">Boutique</string>
+    <string name="label_best_score">Meilleur score</string>
+    <string name="title_selection">Sélection du jeu</string>
+    <string name="label_difficulty">Difficulté</string>
+    <string name="label_mode">Mode de jeu</string>
+    <string name="mode_classic">Classique</string>
+    <string name="mode_riddle">Devinette</string>
+    <string name="mode_timed">Chrono</string>
+    <string name="diff_easy">Facile</string>
+    <string name="diff_medium">Moyen</string>
+    <string name="diff_hard">Difficile</string>
+    <string name="diff_extreme">Extrême</string>
+    <string name="btn_start">Démarrer</string>
+    <string name="btn_hint">Indice</string>
+    <string name="label_pause">Pause</string>
+    <string name="btn_resume">Reprendre</string>
+    <string name="msg_victory">Victoire !</string>
+    <string name="label_name_input">Ton nom</string>
+    <string name="stat_words">Mots trouvés</string>
+    <string name="btn_play_again">Rejouer</string>
+    <string name="btn_new_game">Nouveau jeu</string>
+    <string name="label_share">Partager</string>
+    <string name="btn_home">Accueil</string>
+    <string name="btn_back">Retour</string>
+    <string name="title_scores">Meilleurs scores</string>
+    <string name="btn_clear_scores">Effacer les scores</string>
+    <string name="dialog_clear_title">Effacer les scores ?</string>
+    <string name="dialog_clear_msg">Êtes-vous sûr de vouloir supprimer tous les scores ?</string>
+    <string name="btn_confirm">Effacer</string>
+    <string name="btn_cancel">Annuler</string>
+    <string name="title_settings">Paramètres</string>
+    <string name="label_sound">Son</string>
+    <string name="sub_sound">Sons du jeu</string>
+    <string name="label_haptic">Vibreur</string>
+    <string name="sub_haptic">Retour tactile</string>
+    <string name="label_language">Langue</string>
+    <string name="search_placeholder">Chercher un mot...</string>
+    <string name="label_coins">Pièces</string>
+    <string name="label_no_ads">Sans Publicité</string>
+
+    <string name="theme_animals">Animaux</string>
+    <string name="theme_family">Famille</string>
+    <string name="theme_nature">Nature</string>
+    <string name="theme_body">Corps</string>
+    <string name="theme_food">Nourriture</string>
+    <string name="theme_colors">Couleurs</string>
+    <string name="theme_numbers">Nombres</string>
+    <string name="theme_objects">Objets</string>
+</resources>
